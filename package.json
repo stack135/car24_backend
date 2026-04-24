@@ -1,0 +1,38 @@
+{
+  "name": "create_account",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@bull-board/api": "^7.0.0",
+    "@bull-board/express": "^7.0.0",
+    "@google-cloud/vision": "^5.3.4",
+    "bcrypt": "^6.0.0",
+    "bullmq": "^5.75.2",
+    "cors": "^2.8.6",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.3.1",
+    "expo-server-sdk": "^6.1.0",
+    "express": "^5.2.1",
+    "firebase": "^12.10.0",
+    "firebase-admin": "^13.7.0",
+    "ioredis": "^5.10.0",
+    "jsonwebtoken": "^9.0.3",
+    "minio": "^8.0.7",
+    "multer": "^2.1.1",
+    "nodemailer": "^8.0.1",
+    "nodemon": "^3.1.14",
+    "pg": "^8.20.0",
+    "qrcode": "^1.5.4",
+    "razorpay": "^2.9.6",
+    "sharp": "^0.34.5",
+    "speakeasy": "^2.0.0",
+    "uuid": "^13.0.0"
+  }
+}
